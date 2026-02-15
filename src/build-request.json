@@ -1,80 +1,70 @@
 {
   "kind": "build_request",
-  "title": "Add photo content to the website",
+  "title": "Order photo gallery for Preet Enterprises and update site branding text",
   "priority": "normal",
   "requirements": [
     {
-      "id": "REQ-1",
-      "text": "Establish and apply a cohesive visual theme for the website UI (color palette, typography, spacing, and component styling) that complements photo-heavy content and is used consistently across the main page(s).",
+      "id": "REQ-4",
+      "text": "Update the landing page gallery to display the photo assets in a clear, explicitly defined order for the Preet Enterprises website (do not rely on incidental array order); implement ordering via an explicit numeric `order` field on each gallery item (or equivalent) and render the gallery sorted by that value.",
       "target": "frontend",
       "source": {
         "messageIds": [
-          "msg-2"
+          "msg-1"
         ],
         "quotes": [
-          "Add some photos to the website"
+          "Arrange it in a order in preet enterprices"
         ]
       },
       "acceptanceCriteria": [
-        "A single, coherent visual theme is evident across the main page(s) (typography, colors, spacing).",
-        "Theme does not rely on a default blue/purple gradient look unless already present in the template."
+        "Gallery items have an explicit ordering value in code (e.g., `order: 1,2,3,...`).",
+        "The UI renders gallery items sorted by the explicit order value.",
+        "Changing the order values changes the visual order without any other code changes.",
+        "No backend is used for gallery ordering; it remains static frontend data."
       ]
     },
     {
-      "id": "REQ-2",
-      "text": "Add the new photo assets to the frontend as static files under frontend/public/assets/generated and ensure they are referenced directly from the frontend (not routed through the backend).",
+      "id": "REQ-5",
+      "text": "Update user-facing branding copy on the landing page from \"PhotoStory\" to \"Preet Enterprises\" (header title and footer copyright text) and ensure the visible text remains in English.",
       "target": "frontend",
       "source": {
         "messageIds": [
-          "msg-2"
+          "msg-1"
         ],
         "quotes": [
-          "Add some photos to the website"
+          "Arrange it in a order in preet enterprices"
         ]
       },
       "acceptanceCriteria": [
-        "All required images exist in frontend/public/assets/generated with the exact filenames specified.",
-        "The app loads images as static assets (e.g., via /assets/generated/...) without any backend changes.",
-        "Images render correctly in production build (no broken links)."
-      ]
-    },
-    {
-      "id": "REQ-3",
-      "text": "Update the website’s primary landing page to include a photo-forward layout: a hero section with a large banner photo and a responsive photo gallery section (grid) with captions (English) and basic accessibility (alt text).",
-      "target": "frontend",
-      "source": {
-        "messageIds": [
-          "msg-2"
-        ],
-        "quotes": [
-          "Add some photos to the website"
-        ]
-      },
-      "acceptanceCriteria": [
-        "Landing page displays a hero banner image and a gallery grid containing at least 3 additional photos.",
-        "Gallery is responsive (1 column on small screens, 2–3 columns on larger screens).",
-        "Each image includes meaningful English alt text and a short caption.",
-        "Images are not stretched/distorted (maintains aspect ratio)."
+        "Header site title displays \"Preet Enterprises\".",
+        "Footer copyright line uses \"Preet Enterprises\" instead of \"PhotoStory\".",
+        "All updated user-facing text is in English.",
+        "No changes are made to immutable hook/component paths under frontend/src/hooks or frontend/src/components/ui."
       ]
     }
   ],
   "constraints": [
-    "Do not modify files under frontend/src/components/ui (compose them instead).",
-    "Do not modify immutable hook/bootstrap files (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx).",
-    "Keep backend unchanged unless strictly necessary for serving images (images must be static frontend assets)."
+    "Do not edit any files under frontend/src/components/ui (compose existing shadcn components only).",
+    "Do not edit frontend immutable paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx.",
+    "Keep images referenced as static assets under frontend/public/assets/generated and referenced directly from the frontend (no backend routing).",
+    "Backend remains single-actor; do not add backend logic for gallery ordering."
   ],
   "nonGoals": [
-    "Adding user authentication or gating photos behind login.",
-    "Building a full CMS/admin upload flow for photos.",
-    "Storing photos on the backend canister."
+    "Adding admin UI or drag-and-drop reordering for gallery images.",
+    "Adding new authentication or role-based access to manage photo order.",
+    "Integrating external APIs or databases to store photo metadata/order."
   ],
   "imageRequirements": {
-    "required": [
-      "Photorealistic hero banner image of a modern workspace with warm natural light (hero-workspace.dim_1600x900.png)",
-      "Photorealistic image of a coffee cup and notebook on a wooden table, soft depth of field (gallery-coffee.dim_1200x800.png)",
-      "Photorealistic image of a city street at golden hour with subtle motion blur (gallery-city.dim_1200x800.png)",
-      "Photorealistic image of a minimal indoor plant corner with neutral tones (gallery-plant.dim_1200x800.png)"
-    ],
+    "required": [],
     "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
   }
 }

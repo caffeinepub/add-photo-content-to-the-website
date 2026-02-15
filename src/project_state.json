@@ -1,11 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 3,
-  "summary": "New project",
+  "projectStateVersion": 5,
+  "summary": "Add photo content to the website for Preet Enterprises, including arranging photos in a specific order.",
   "architectural_notes": [],
   "known_issues": [],
   "isFixRequest": false,
-  "imageRequirements": "## Required Images\n- Photorealistic hero banner image of a modern workspace with warm natural light (hero-workspace.dim_1600x900.png)\n- Photorealistic image of a coffee cup and notebook on a wooden table, soft depth of field (gallery-coffee.dim_1200x800.png)\n- Photorealistic image of a city street at golden hour with subtle motion blur (gallery-city.dim_1200x800.png)\n- Photorealistic image of a minimal indoor plant corner with neutral tones (gallery-plant.dim_1200x800.png)",
   "existing_features": [
     {
       "id": "feature-establish-and-apply-a-cohesive-visual-theme-for-the-website-ui-color-palette-typography-spacing-and-component-styling-that-complements-photo-heavy-content-and-is-used-consistently-across-the-main-page-s",
@@ -30,6 +29,22 @@
         "REQ-3"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-update-the-landing-page-gallery-to-display-the-photo-assets-in-a-clear-explicitly-defined-order-for-the-preet-enterprises-website-do-not-rely-on-incidental-array-order-implement-ordering-via-an-explicit-numeric-order-field-on-each-gallery-item-or-equivalent-and-render-the-gallery-sorted-by-that-value",
+      "title": "Update the landing page gallery to display the photo assets in a clear, explicitly defined order for the Preet Enterprises website (do not rely on incidental array order); implement ordering via an explicit numeric `order` field on each gallery item (or equivalent) and render the gallery sorted by that value.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-user-facing-branding-copy-on-the-landing-page-from-photostory-to-preet-enterprises-header-title-and-footer-copyright-text-and-ensure-the-visible-text-remains-in-english",
+      "title": "Update user-facing branding copy on the landing page from \"PhotoStory\" to \"Preet Enterprises\" (header title and footer copyright text) and ensure the visible text remains in English.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
@@ -38,9 +53,15 @@
       "summary": "Add photos to the website (create/insert image content into relevant pages/sections)",
       "reqIds": [],
       "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Arrange/order the photo assets as requested for the Preet Enterprises site/section (e.g., gallery ordering)",
+      "reqIds": [],
+      "status": "pending"
     }
   ],
-  "projectName": "Add photo content to the website",
+  "projectName": "Preet Enterprises photo content ordering",
   "clarification_mode": "instant",
   "clarification_rounds": 0
 }

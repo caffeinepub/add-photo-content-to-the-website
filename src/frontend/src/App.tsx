@@ -7,21 +7,123 @@ function App() {
 
   const galleryImages = [
     {
-      src: '/assets/generated/gallery-coffee.dim_1200x800.png',
-      alt: 'Coffee cup and notebook on wooden table with soft natural lighting',
-      caption: 'Morning Inspiration'
+      order: 1,
+      src: '/assets/IMG-20251231-WA0002 (2).jpg',
+      alt: 'Product showcase',
+      caption: 'Featured Product'
     },
     {
-      src: '/assets/generated/gallery-city.dim_1200x800.png',
-      alt: 'City street at golden hour with warm sunlight and motion blur',
-      caption: 'Urban Golden Hour'
+      order: 2,
+      src: '/assets/IMG-20251231-WA0002 (3).jpg',
+      alt: 'Product display',
+      caption: 'Quality Display'
     },
     {
-      src: '/assets/generated/gallery-plant.dim_1200x800.png',
-      alt: 'Minimal indoor plant corner with neutral tones and natural light',
-      caption: 'Peaceful Spaces'
+      order: 3,
+      src: '/assets/IMG-20260102-WA0001.jpg',
+      alt: 'Enterprise showcase',
+      caption: 'Our Collection'
+    },
+    {
+      order: 4,
+      src: '/assets/IMG-20260102-WA0002.jpg',
+      alt: 'Product range',
+      caption: 'Wide Range'
+    },
+    {
+      order: 5,
+      src: '/assets/IMG-20260124-WA0011.jpg',
+      alt: 'Featured item',
+      caption: 'Premium Selection'
+    },
+    {
+      order: 6,
+      src: '/assets/IMG-20260202-WA0008.jpg',
+      alt: 'Product detail',
+      caption: 'Detailed View'
+    },
+    {
+      order: 7,
+      src: '/assets/IMG-20260202-WA0009.jpg',
+      alt: 'Showcase item',
+      caption: 'Quality Products'
+    },
+    {
+      order: 8,
+      src: '/assets/IMG-20260202-WA0010.jpg',
+      alt: 'Product presentation',
+      caption: 'Professional Display'
+    },
+    {
+      order: 9,
+      src: '/assets/IMG-20260202-WA0011.jpg',
+      alt: 'Enterprise product',
+      caption: 'Business Solutions'
+    },
+    {
+      order: 10,
+      src: '/assets/IMG-20260202-WA0012.jpg',
+      alt: 'Product lineup',
+      caption: 'Complete Range'
+    },
+    {
+      order: 11,
+      src: '/assets/IMG-20260202-WA0013.jpg',
+      alt: 'Featured showcase',
+      caption: 'Top Selection'
+    },
+    {
+      order: 12,
+      src: '/assets/IMG-20260202-WA0014.jpg',
+      alt: 'Product gallery',
+      caption: 'Gallery View'
+    },
+    {
+      order: 13,
+      src: '/assets/IMG-20260202-WA0015.jpg',
+      alt: 'Enterprise display',
+      caption: 'Professional Range'
+    },
+    {
+      order: 14,
+      src: '/assets/IMG-20260202-WA0016.jpg',
+      alt: 'Product collection',
+      caption: 'Curated Collection'
+    },
+    {
+      order: 15,
+      src: '/assets/IMG-20260202-WA0017.jpg',
+      alt: 'Showcase display',
+      caption: 'Display Excellence'
+    },
+    {
+      order: 16,
+      src: '/assets/IMG-20260202-WA0018.jpg',
+      alt: 'Product feature',
+      caption: 'Featured Items'
+    },
+    {
+      order: 17,
+      src: '/assets/IMG-20260202-WA0019.jpg',
+      alt: 'Enterprise showcase',
+      caption: 'Business Display'
+    },
+    {
+      order: 18,
+      src: '/assets/IMG-20260202-WA0020-1.jpg',
+      alt: 'Product highlight',
+      caption: 'Highlighted Products'
+    },
+    {
+      order: 19,
+      src: '/assets/IMG-20260202-WA0020.jpg',
+      alt: 'Final showcase',
+      caption: 'Complete Showcase'
     }
   ];
+
+  // Sort gallery images by order field
+  const sortedGalleryImages = [...galleryImages].sort((a, b) => a.order - b.order);
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
@@ -35,9 +137,9 @@ function App() {
               </div>
               <div>
                 <h1 className="text-lg font-semibold tracking-tight text-foreground">
-                  PhotoStory
+                  Preet Enterprises
                 </h1>
-                <p className="text-xs text-muted-foreground">Capturing moments</p>
+                <p className="text-xs text-muted-foreground">Quality Products</p>
               </div>
             </div>
             <nav className="hidden md:flex items-center gap-6">
@@ -77,10 +179,10 @@ function App() {
           <div className="absolute inset-0 z-20 flex items-center justify-center">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
               <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white drop-shadow-2xl mb-4 tracking-tight">
-                Visual Stories
+                Preet Enterprises
               </h2>
               <p className="text-lg md:text-xl text-white/90 drop-shadow-lg max-w-2xl mx-auto font-light">
-                Discover the beauty in everyday moments through our lens
+                Your trusted partner for quality products and services
               </p>
             </div>
           </div>
@@ -91,17 +193,17 @@ function App() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12 md:mb-16">
               <h3 className="text-3xl md:text-4xl font-bold text-foreground mb-4 tracking-tight">
-                Featured Collection
+                Our Product Gallery
               </h3>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                A curated selection of moments that tell a story
+                Explore our comprehensive range of quality products
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-              {galleryImages.map((image, index) => (
+              {sortedGalleryImages.map((image) => (
                 <Card
-                  key={index}
+                  key={image.order}
                   className="group overflow-hidden border-border/50 hover:border-primary/50 transition-all duration-300 hover:shadow-xl"
                 >
                   <CardContent className="p-0">
@@ -133,16 +235,16 @@ function App() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mx-auto text-center">
               <h3 className="text-3xl md:text-4xl font-bold text-foreground mb-6 tracking-tight">
-                About Our Vision
+                About Preet Enterprises
               </h3>
               <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                We believe that every moment holds a story worth telling. Through our photography,
-                we capture the essence of life's beautiful details—from the quiet morning coffee
-                to the vibrant energy of city streets at golden hour.
+                At Preet Enterprises, we are committed to delivering excellence through our
+                comprehensive range of quality products and services. Our dedication to customer
+                satisfaction and product quality sets us apart in the industry.
               </p>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                Our mission is to inspire you to see the extraordinary in the ordinary,
-                one frame at a time.
+                With years of experience and a focus on innovation, we continue to serve our
+                customers with integrity and professionalism.
               </p>
             </div>
           </div>
@@ -153,10 +255,10 @@ function App() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mx-auto text-center">
               <h3 className="text-3xl md:text-4xl font-bold text-foreground mb-6 tracking-tight">
-                Let's Connect
+                Get In Touch
               </h3>
               <p className="text-muted-foreground text-lg mb-8">
-                Follow our journey and stay inspired with our latest captures
+                Connect with us to learn more about our products and services
               </p>
               <div className="flex justify-center gap-6">
                 <a
@@ -197,7 +299,7 @@ function App() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <span>© {currentYear} PhotoStory. All rights reserved.</span>
+              <span>© {currentYear} Preet Enterprises. All rights reserved.</span>
             </div>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <span>Built with</span>
@@ -205,7 +307,7 @@ function App() {
               <span>using</span>
               <a
                 href={`https://caffeine.ai/?utm_source=Caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(
-                  typeof window !== 'undefined' ? window.location.hostname : 'photostory-app'
+                  typeof window !== 'undefined' ? window.location.hostname : 'preet-enterprises'
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"

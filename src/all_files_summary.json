@@ -1,15 +1,15 @@
 {
-  "backend/main.mo": "Empty Motoko actor with no backend logic.",
-  "feature_evidence.json": "Feature report mapping UI, asset, and layout updates to affected frontend files and components.",
-  "frontend-file-summaries.txt": "Text summaries describing the purpose of key frontend files.",
-  "frontend/index.css": "Tailwind base stylesheet defining OKLCH color variables and dark mode tokens for layout styling.",
-  "frontend/index.html": "HTML entry point that mounts the React app at #root and loads main.tsx.",
-  "frontend/src/App.tsx": "Main React component implementing the photo‑forward UI with hero image, gallery, navigation, and sections.",
-  "frontend/src/hooks/useActor.ts": "React Query hook that creates and refreshes a backend actor based on the user’s identity.",
-  "frontend/src/hooks/useInternetIdentity.ts": "Authentication context and provider handling Internet Identity login, persistence, and identity state.",
-  "frontend/src/hooks/useQueries.ts": "Placeholder hook exposing actor and fetch state for future backend interactions.",
-  "frontend/src/index.css": "Global theme stylesheet defining warm earth‑tone OKLCH palette and typography rules for light/dark modes.",
-  "frontend/src/main.tsx": "App bootstrap wiring React Query, Internet Identity provider, and global styles.",
-  "frontend/tailwind.config.js": "Tailwind config enabling extended fonts, colors, radius, shadows, and plugins for the design system.",
-  "project_state.json": "Defines project metadata, existing and new feature requests, required images, and current state for adding photo content to the website."
+  "backend/main.mo": "Empty Motoko actor with no implemented logic.",
+  "feature_evidence.json": "Metadata file documenting implemented features, affected files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Prewritten summaries of major frontend files including App, hooks, global styles, and Tailwind config.",
+  "frontend/index.css": "Global Tailwind base layer defining OKLCH color variables and dark mode overrides for styling.",
+  "frontend/index.html": "Base HTML page mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Main React component rendering ordered product gallery, branding header, sections, and footer.",
+  "frontend/src/hooks/useActor.ts": "React hook creating and refreshing a backend actor based on Internet Identity state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Comprehensive Internet Identity provider and hook managing login, identity loading, and state.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder React Query integration exposing actor data for future backend use.",
+  "frontend/src/index.css": "Global warm-toned OKLCH theme with light/dark mode variables, typography tweaks, and utilities.",
+  "frontend/src/main.tsx": "App entry point setting up React Query, Internet Identity provider, and rendering App.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending fonts, colors, shadows, container settings, and animations.",
+  "project_state.json": "Defines the current project state for adding and ordering photo content on the Preet Enterprises website, including existing features and pending requests. Contains metadata, feature listings, and project configuration fields."
 }

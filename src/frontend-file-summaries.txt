@@ -1,5 +1,5 @@
 {
-  "frontend/src/App.tsx": "Main application component featuring a photo gallery website with hero section, responsive gallery grid, about section, and footer with proper navigation and social links.",
+  "frontend/src/App.tsx": "Main application component for Preet Enterprises featuring a product gallery with explicit ordering (19 images sorted by order field), hero section, about section, contact section with social links, and branded header/footer with company name throughout.",
   "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks to interact with the backend; currently empty as all images are static assets.",
   "frontend/src/index.css": "Global styles with warm earth-tone OKLCH color system (terracotta primary, sand secondary) for both light and dark modes, optimized for photo-heavy layouts.",
   "frontend/tailwind.config.js": "Tailwind configuration extended with Inter font family, custom border radius values, and soft shadow utilities to support the warm, modern design aesthetic."

@@ -2,28 +2,8 @@
   "kind": "feature_evidence_report",
   "features": [
     {
-      "featureId": "feature-establish-and-apply-a-cohesive-visual-theme-for-the-website-ui-color-palette-typography-spacing-and-component-styling-that-complements-photo-heavy-content-and-is-used-consistently-across-the-main-page-s",
-      "featureTitle": "Establish and apply a cohesive visual theme for the website UI (color palette, typography, spacing, and component styling) that complements photo-heavy content and is used consistently across the main page(s).",
-      "files": [
-        "frontend/src/App.tsx",
-        "frontend/src/index.css",
-        "frontend/tailwind.config.js"
-      ],
-      "components": [
-        "core-infrastructure@1.0.2",
-        "shadcn-ui@1.0.0",
-        "build-template-react@1.0.0",
-        "initial-app@1.0.0",
-        "github-export-icp-cli@1.0.0"
-      ],
-      "testIds": [
-        "REQ-1"
-      ],
-      "confidence": "high"
-    },
-    {
-      "featureId": "feature-add-the-new-photo-assets-to-the-frontend-as-static-files-under-frontend-public-assets-generated-and-ensure-they-are-referenced-directly-from-the-frontend-not-routed-through-the-backend",
-      "featureTitle": "Add the new photo assets to the frontend as static files under frontend/public/assets/generated and ensure they are referenced directly from the frontend (not routed through the backend).",
+      "featureId": "feature-update-the-landing-page-gallery-to-display-the-photo-assets-in-a-clear-explicitly-defined-order-for-the-preet-enterprises-website-do-not-rely-on-incidental-array-order-implement-ordering-via-an-explicit-numeric-order-field-on-each-gallery-item-or-equivalent-and-render-the-gallery-sorted-by-that-value",
+      "featureTitle": "Update the landing page gallery to display the photo assets in a clear, explicitly defined order for the Preet Enterprises website (do not rely on incidental array order); implement ordering via an explicit numeric `order` field on each gallery item (or equivalent) and render the gallery sorted by that value.",
       "files": [
         "frontend/src/App.tsx"
       ],
@@ -35,13 +15,13 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-2"
+        "REQ-4"
       ],
       "confidence": "high"
     },
     {
-      "featureId": "feature-update-the-website-s-primary-landing-page-to-include-a-photo-forward-layout-a-hero-section-with-a-large-banner-photo-and-a-responsive-photo-gallery-section-grid-with-captions-english-and-basic-accessibility-alt-text",
-      "featureTitle": "Update the website’s primary landing page to include a photo-forward layout: a hero section with a large banner photo and a responsive photo gallery section (grid) with captions (English) and basic accessibility (alt text).",
+      "featureId": "feature-update-user-facing-branding-copy-on-the-landing-page-from-photostory-to-preet-enterprises-header-title-and-footer-copyright-text-and-ensure-the-visible-text-remains-in-english",
+      "featureTitle": "Update user-facing branding copy on the landing page from \"PhotoStory\" to \"Preet Enterprises\" (header title and footer copyright text) and ensure the visible text remains in English.",
       "files": [
         "frontend/src/App.tsx"
       ],
@@ -53,7 +33,7 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-3"
+        "REQ-5"
       ],
       "confidence": "high"
     }

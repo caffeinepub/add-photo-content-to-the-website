@@ -1,11 +1,10 @@
 # Specification
 
 ## Summary
-**Goal:** Add photo content to the website with a cohesive, photo-forward landing page design.
+**Goal:** Ensure the Preet Enterprises landing page gallery shows photos in a clearly defined, controllable order and update visible branding text to “Preet Enterprises.”
 
 **Planned changes:**
-- Define and apply a consistent visual theme (colors, typography, spacing, component styling) across the main landing page.
-- Add provided photo assets as static files under `frontend/public/assets/generated` and reference them directly in the frontend.
-- Update the primary landing page with a hero section (large banner photo) and a responsive gallery grid (with English captions and meaningful alt text).
+- Add an explicit numeric `order` field (or equivalent) to each landing page gallery item and render the gallery sorted by this value (static frontend data; no backend ordering).
+- Update landing page branding copy from “PhotoStory” to “Preet Enterprises” (header title and footer copyright), keeping the visible text in English.
 
-**User-visible outcome:** Visitors see a redesigned landing page featuring a large hero photo and a responsive photo gallery (at least 3 photos) with captions and accessible alt text.
+**User-visible outcome:** The gallery displays photos in a consistent, intentional sequence that can be changed by editing order values, and the site branding reads “Preet Enterprises” in the header and footer.
