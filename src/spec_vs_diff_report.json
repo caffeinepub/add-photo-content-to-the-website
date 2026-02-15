@@ -1,0 +1,68 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-15T12:54:07.510Z",
+  "summary": "Implemented a photo-forward landing page with hero image reference and gallery image metadata, and introduced a warm earth-tone Tailwind theme in frontend/src/index.css. However, the required static image assets themselves are not present in the diff, and parts of the gallery layout/responsiveness cannot be verified due to truncation. Also includes unrequested backend and auth/query hook scaffolding changes.",
+  "missing_requirements": [
+    {
+      "id": "REQ-2",
+      "requirement": "Add the new photo assets to the frontend as static files under frontend/public/assets/generated and ensure they are referenced directly from the frontend (not routed through the backend).",
+      "reason": "The code references the expected /assets/generated/*.png paths, but the diff does not include adding the actual image files under frontend/public/assets/generated (or anywhere). Acceptance criteria requires the files to exist with exact filenames.",
+      "evidence": [
+        "frontend/src/App.tsx (references /assets/generated/hero-workspace.dim_1600x900.png and gallery-*.png)"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "requirement": "Update the website’s primary landing page to include a photo-forward layout: a hero section with a large banner photo and a responsive photo gallery section (grid) with captions (English) and basic accessibility (alt text).",
+      "reason": "Hero image and gallery image metadata (alt/caption) are visible, but the diff is truncated before the actual gallery grid markup/classes are shown, so responsiveness (1 column small, 2–3 columns larger) and caption rendering cannot be confirmed from provided evidence.",
+      "evidence": [
+        "frontend/src/App.tsx (truncated around Gallery Section)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Backend changed/added as an empty actor module.",
+      "reason": "BuildRequest explicitly says to keep backend unchanged unless strictly necessary for serving images (images must be static frontend assets). Adding backend/main.mo is not requested and not necessary for static asset serving.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Added/changed Internet Identity and actor/query hook scaffolding unrelated to the photo-content requirements.",
+      "reason": "Non-goals include adding authentication or gating photos behind login; BuildRequest also constrained not to modify certain hook/bootstrap files. The diff introduces these hook files and React Query placeholder logic despite no requirement to do so for static images.",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/hooks/useQueries.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "Added a second CSS file (frontend/index.css) alongside frontend/src/index.css, potentially duplicating/conflicting global styling.",
+      "reason": "BuildRequest only asks for a cohesive theme; introducing an additional top-level CSS file is not requested and may be accidental/unused (main.tsx imports ./index.css from src).",
+      "evidence": [
+        "frontend/index.css",
+        "frontend/src/main.tsx",
+        "frontend/src/index.css"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

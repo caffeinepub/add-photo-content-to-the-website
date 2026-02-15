@@ -1,0 +1,61 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-establish-and-apply-a-cohesive-visual-theme-for-the-website-ui-color-palette-typography-spacing-and-component-styling-that-complements-photo-heavy-content-and-is-used-consistently-across-the-main-page-s",
+      "featureTitle": "Establish and apply a cohesive visual theme for the website UI (color palette, typography, spacing, and component styling) that complements photo-heavy content and is used consistently across the main page(s).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-new-photo-assets-to-the-frontend-as-static-files-under-frontend-public-assets-generated-and-ensure-they-are-referenced-directly-from-the-frontend-not-routed-through-the-backend",
+      "featureTitle": "Add the new photo assets to the frontend as static files under frontend/public/assets/generated and ensure they are referenced directly from the frontend (not routed through the backend).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-website-s-primary-landing-page-to-include-a-photo-forward-layout-a-hero-section-with-a-large-banner-photo-and-a-responsive-photo-gallery-section-grid-with-captions-english-and-basic-accessibility-alt-text",
+      "featureTitle": "Update the website’s primary landing page to include a photo-forward layout: a hero section with a large banner photo and a responsive photo gallery section (grid) with captions (English) and basic accessibility (alt text).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

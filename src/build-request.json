@@ -1,0 +1,80 @@
+{
+  "kind": "build_request",
+  "title": "Add photo content to the website",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Establish and apply a cohesive visual theme for the website UI (color palette, typography, spacing, and component styling) that complements photo-heavy content and is used consistently across the main page(s).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add some photos to the website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A single, coherent visual theme is evident across the main page(s) (typography, colors, spacing).",
+        "Theme does not rely on a default blue/purple gradient look unless already present in the template."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add the new photo assets to the frontend as static files under frontend/public/assets/generated and ensure they are referenced directly from the frontend (not routed through the backend).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add some photos to the website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All required images exist in frontend/public/assets/generated with the exact filenames specified.",
+        "The app loads images as static assets (e.g., via /assets/generated/...) without any backend changes.",
+        "Images render correctly in production build (no broken links)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Update the website’s primary landing page to include a photo-forward layout: a hero section with a large banner photo and a responsive photo gallery section (grid) with captions (English) and basic accessibility (alt text).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add some photos to the website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Landing page displays a hero banner image and a gallery grid containing at least 3 additional photos.",
+        "Gallery is responsive (1 column on small screens, 2–3 columns on larger screens).",
+        "Each image includes meaningful English alt text and a short caption.",
+        "Images are not stretched/distorted (maintains aspect ratio)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui (compose them instead).",
+    "Do not modify immutable hook/bootstrap files (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx).",
+    "Keep backend unchanged unless strictly necessary for serving images (images must be static frontend assets)."
+  ],
+  "nonGoals": [
+    "Adding user authentication or gating photos behind login.",
+    "Building a full CMS/admin upload flow for photos.",
+    "Storing photos on the backend canister."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Photorealistic hero banner image of a modern workspace with warm natural light (hero-workspace.dim_1600x900.png)",
+      "Photorealistic image of a coffee cup and notebook on a wooden table, soft depth of field (gallery-coffee.dim_1200x800.png)",
+      "Photorealistic image of a city street at golden hour with subtle motion blur (gallery-city.dim_1200x800.png)",
+      "Photorealistic image of a minimal indoor plant corner with neutral tones (gallery-plant.dim_1200x800.png)"
+    ],
+    "edits": []
+  }
+}

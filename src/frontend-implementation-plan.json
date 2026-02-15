@@ -1,0 +1,85 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add photo-forward landing content with cohesive theme and static image assets",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Define and apply a cohesive, photo-complementary visual theme (palette, typography, spacing) consistently across the landing experience.",
+      "acceptanceCriteria": [
+        "A single, coherent visual theme is evident across the main page(s) (typography, colors, spacing).",
+        "Theme does not rely on a default blue/purple gradient look unless already present in the template."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create global theme styles using Tailwind layers/CSS variables (warm neutrals, readable typography, consistent spacing) to support photo-heavy layouts; ensure defaults do not introduce a blue/purple gradient look."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extension to align with the new cohesive theme (e.g., font family and/or neutral accent tokens) used by the landing page styling."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Implement the main app shell and apply theme-consistent layout primitives (background, typography scale, spacing) across the landing content. Use shadcn-ui components (e.g., Card) only by composition (do not modify frontend/src/components/ui); verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add required photo assets as static frontend files under frontend/public/assets/generated and reference them directly in the UI.",
+      "acceptanceCriteria": [
+        "All required images exist in frontend/public/assets/generated with the exact filenames specified.",
+        "The app loads images as static assets (e.g., via /assets/generated/...) without any backend changes.",
+        "Images render correctly in production build (no broken links)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/hero-workspace.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated hero banner image asset at the exact path frontend/public/assets/generated/hero-workspace.dim_1600x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/gallery-coffee.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at the exact path frontend/public/assets/generated/gallery-coffee.dim_1200x800.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/gallery-city.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at the exact path frontend/public/assets/generated/gallery-city.dim_1200x800.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/gallery-plant.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated gallery image asset at the exact path frontend/public/assets/generated/gallery-plant.dim_1200x800.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Reference the static image assets directly from the frontend using their /assets/generated/* paths (no backend involvement) and ensure they are used in the hero and gallery UI."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Update the primary landing page to include a hero banner photo and a responsive gallery grid with English captions and accessible alt text.",
+      "acceptanceCriteria": [
+        "Landing page displays a hero banner image and a gallery grid containing at least 3 additional photos.",
+        "Gallery is responsive (1 column on small screens, 2–3 columns on larger screens).",
+        "Each image includes meaningful English alt text and a short caption.",
+        "Images are not stretched/distorted (maintains aspect ratio)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Build the landing page layout: hero section using frontend/public/assets/generated/hero-workspace.dim_1600x900.png, plus a responsive gallery grid using frontend/public/assets/generated/gallery-coffee.dim_1200x800.png, frontend/public/assets/generated/gallery-city.dim_1200x800.png, and frontend/public/assets/generated/gallery-plant.dim_1200x800.png. Include meaningful English alt text and visible captions; ensure images maintain aspect ratio (e.g., object-fit styling). Use shadcn-ui components (e.g., Card) by composition for gallery items if desired; verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

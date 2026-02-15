@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main application component featuring a photo gallery website with hero section, responsive gallery grid, about section, and footer with proper navigation and social links.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks to interact with the backend; currently empty as all images are static assets.",
+  "frontend/src/index.css": "Global styles with warm earth-tone OKLCH color system (terracotta primary, sand secondary) for both light and dark modes, optimized for photo-heavy layouts.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Inter font family, custom border radius values, and soft shadow utilities to support the warm, modern design aesthetic."
+}

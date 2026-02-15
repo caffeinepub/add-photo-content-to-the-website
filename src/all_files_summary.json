@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no backend logic.",
+  "feature_evidence.json": "Feature report mapping UI, asset, and layout updates to affected frontend files and components.",
+  "frontend-file-summaries.txt": "Text summaries describing the purpose of key frontend files.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH color variables and dark mode tokens for layout styling.",
+  "frontend/index.html": "HTML entry point that mounts the React app at #root and loads main.tsx.",
+  "frontend/src/App.tsx": "Main React component implementing the photo‑forward UI with hero image, gallery, navigation, and sections.",
+  "frontend/src/hooks/useActor.ts": "React Query hook that creates and refreshes a backend actor based on the user’s identity.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Authentication context and provider handling Internet Identity login, persistence, and identity state.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder hook exposing actor and fetch state for future backend interactions.",
+  "frontend/src/index.css": "Global theme stylesheet defining warm earth‑tone OKLCH palette and typography rules for light/dark modes.",
+  "frontend/src/main.tsx": "App bootstrap wiring React Query, Internet Identity provider, and global styles.",
+  "frontend/tailwind.config.js": "Tailwind config enabling extended fonts, colors, radius, shadows, and plugins for the design system.",
+  "project_state.json": "Defines project metadata, existing and new feature requests, required images, and current state for adding photo content to the website."
+}
